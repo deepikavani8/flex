@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gourmet Catering Flex</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      color: #000;
+      background-color: #fff;
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1551218808-94e220e084d2');
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      letter-spacing: 4px;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: center;
+      background-color: white;
+      border-bottom: 1px solid #ccc;
+      padding: 12px 0;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: #000;
+      padding: 10px 20px;
+      font-weight: bold;
+    }
+
+    .nav a:hover {
+      background-color: #eee;
+    }
+
+    .section {
+      display: flex;
+      flex-direction: row;
+      padding: 50px 20px;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .section.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .section img {
+      width: 50%;
+      max-width: 500px;
+      height: auto;
+    }
+
+    .content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .content h2 {
+      margin-top: 0;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .form-group button {
+      width: fit-content;
+      padding: 10px 20px;
+      background-color: #eee;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .form-group button:hover {
+      background-color: #ddd;
+    }
+
+    .footer {
+      background-color: #f1f1f1;
+      padding: 30px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Gourmet Delight</h1>
+    <p>Crafting Culinary Perfection</p>
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav">
+    <a href="#">About</a>
+    <a href="#">Menu</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <!-- About -->
+  <div class="section">
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Delicious food" />
+    <div class="content">
+      <h2>About Us</h2>
+      <p>We specialize in premium catering experiences with gourmet meals, styled service, and authentic flavors. Let your next event be unforgettable.</p>
+    </div>
+  </div>
+
+  <!-- Menu -->
+  <div class="section reverse">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Elegant table setup" />
+    <div class="content">
+      <h2>Our Menu</h2>
+      <p>Fresh ingredients, artistic presentation, and customizable dishes. Whether you're looking for vegan options or decadent classics, we cater to all tastes.</p>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="section">
+    <img src="https://images.unsplash.com/photo-1506368249639-73a05d6f6488" alt="Catering event" />
+    <div class="content">
+      <h2>Contact</h2>
+      <p>Reach out to schedule a tasting or book an event. We’re here to make your culinary vision a reality. Book early to reserve your spot!</p>
+      <form class="form-group">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <input type="number" placeholder="Number of Guests" required>
+        <input type="text" placeholder="Event Location" required>
+        <input type="datetime-local" required>
+        <textarea rows="4" placeholder="Additional Details / Special Requests"></textarea>
+        <button type="submit">Send Inquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>© 2025 Gourmet Delight • Crafted with Flexbox</p>
+  </div>
+
+</body>
+</html>
